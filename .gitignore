@@ -1,0 +1,6 @@
+Input_Images/
+Detected_Faces/
+*.task
+*.xml
+__pycache__/
+.env
